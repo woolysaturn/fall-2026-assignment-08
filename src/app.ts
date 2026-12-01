@@ -40,7 +40,7 @@ app.get('/api/v1/add', function (req, res) {
   const operands = getOperands(req, res);
   if (!operands) return;
 
-  res.status(501).json({ error: 'Not implemented' });
+  res.status(200).json({ result: operands.a + operands.b });
 });
 
 // TODO: Implement the subtract endpoint
@@ -51,7 +51,7 @@ app.get('/api/v1/subtract', function (req, res) {
   const operands = getOperands(req, res);
   if (!operands) return;
 
-  res.status(501).json({ error: 'Not implemented' });
+  res.status(200).json({ result: operands.a - operands.b });
 });
 
 // TODO: Implement the multiply endpoint
@@ -62,7 +62,7 @@ app.get('/api/v1/multiply', function (req, res) {
   const operands = getOperands(req, res);
   if (!operands) return;
 
-  res.status(501).json({ error: 'Not implemented' });
+  res.status(200).json({ result: operands.a * operands.b });
 });
 
 // TODO: Implement the divide endpoint
@@ -79,5 +79,5 @@ app.get('/api/v1/divide', function (req, res) {
     return;
   }
 
-  res.status(501).json({ error: 'Not implemented' });
+  res.status(200).json({ result: operands.a / operands.b });
 });
